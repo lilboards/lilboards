@@ -37,7 +37,7 @@
     "linkifyjs": "4.4.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-redux": "9.3.1",
+    "react-redux": "9.3.2",
     "react-router-dom": "7.18.8"
   },
   "devDependencies": {
